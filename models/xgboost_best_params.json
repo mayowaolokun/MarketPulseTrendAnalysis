@@ -1,0 +1,9 @@
+{
+    "classifier__subsample": 1.0,
+    "classifier__n_estimators": 300,
+    "classifier__min_child_weight": 1,
+    "classifier__max_depth": 3,
+    "classifier__learning_rate": 0.03,
+    "classifier__gamma": 0,
+    "classifier__colsample_bytree": 1.0
+}

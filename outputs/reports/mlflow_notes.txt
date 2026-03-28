@@ -1,0 +1,15 @@
+
+MLflow Tracking Notes
+
+Experiment: stock_trend_phase2_tracking
+
+Runs logged:
+- logistic_regression_baseline
+- tuned_random_forest
+- tuned_xgboost_final
+
+Selected final model:
+- Tuned XGBoost
+
+Reason:
+- Highest observed test accuracy in Phase 1 model comparison.

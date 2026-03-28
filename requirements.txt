@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+xgboost
+joblib
+fastapi
+uvicorn
+streamlit
+requests
+pydantic
+mlflow
+pytest
+httpx
+plotly
+python-dotenv

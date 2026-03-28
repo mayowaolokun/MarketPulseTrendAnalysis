@@ -1,0 +1,8 @@
+model,test_accuracy
+Tuned XGBoost,0.3743
+Baseline XGBoost,0.3737
+Logistic Regression,0.373
+Tuned Random Forest,0.3726
+Random Forest v2,0.367
+Random Forest v1,0.3601
+LSTM v2,0.3245

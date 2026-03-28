@@ -1,0 +1,23 @@
+{
+    "model_name": "stock_trend_predictor",
+    "model_type": "Tuned XGBoost",
+    "task": "3-class stock trend classification",
+    "target_classes": [
+        "Downtrend",
+        "Sideways",
+        "Uptrend"
+    ],
+    "selected_for_phase2": true,
+    "phase1_best_test_accuracy": 0.3743,
+    "key_findings": [
+        "Tuned XGBoost was the best-performing Phase 1 model.",
+        "Sector context was an important predictive feature.",
+        "Volatility and trend features were among the strongest predictors.",
+        "Downtrend was the hardest class to classify reliably."
+    ],
+    "limitations": [
+        "Overall predictive performance remains modest.",
+        "Class separation is weak due to noisy financial data.",
+        "Model performance should be validated with backtesting before production use."
+    ]
+}
